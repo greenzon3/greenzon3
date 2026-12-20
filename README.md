@@ -37,8 +37,7 @@ This profile is where I keep the tools, labs, and automation experiments I build
 #### Projects & labs
 
 - **Operational automation** — Local batch app built with Google AI Studio that processes 80 to 180 official PDF letters into structured spreadsheets, alongside Python 3.12 and PowerShell 7 scripts for Windows file routines and network diagnostics.
-- **api-sentinel** *(publishing)* — Async Python / FastAPI / Docker microservice that audits web security posture: HTTP security headers, TLS/SSL handshake and certificate health, and active SSRF protection against private and loopback ranges.
-  <!-- Uncomment once published: https://github.com/greenzon3/api-sentinel -->
+- **[api-sentinel](https://github.com/greenzon3/api-sentinel)** — Async Python / FastAPI / Docker microservice that audits web security posture: HTTP security headers, TLS/SSL handshake and certificate health, and active SSRF protection against private and loopback ranges.
 - **netwatch** *(in progress)* — Local network connection monitor and host baseline detector in Python (`psutil`), built for hands-on Blue Team practice directly on my own machine.
   <!-- Uncomment once published: https://github.com/greenzon3/netwatch -->
 
@@ -68,8 +67,7 @@ Este perfil reúne as ferramentas, laboratórios e automações que venho constr
 ### Projetos e laboratórios
 
 - **Automação operacional** — Aplicativo local criado no Google AI Studio que processa lotes de 80 a 180 ofícios em PDF e estrutura os dados em planilha, além de scripts em Python 3.12 e PowerShell 7 para rotinas de arquivos no Windows e diagnóstico de rede.
-- **api-sentinel** *(em publicação)* — Microsserviço assíncrono em Python / FastAPI / Docker para auditoria de postura de segurança web: checagem de headers HTTP, inspeção TLS/SSL e bloqueio ativo contra SSRF em faixas privadas e loopback.
-  <!-- Descomente após publicar: https://github.com/greenzon3/api-sentinel -->
+- **[api-sentinel](https://github.com/greenzon3/api-sentinel)** — Microsserviço assíncrono em Python / FastAPI / Docker para auditoria de postura de segurança web: checagem de headers HTTP, inspeção TLS/SSL e bloqueio ativo contra SSRF em faixas privadas e loopback.
 - **netwatch** *(em andamento)* — Monitor local de conexões de rede e baseline de host em Python (`psutil`), desenvolvido para prática de Blue Team rodando de forma segura na própria máquina.
   <!-- Descomente após publicar: https://github.com/greenzon3/netwatch -->
 
