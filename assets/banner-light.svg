@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" role="img" aria-labelledby="title desc">
+  <title id="title">Lucas Alves Santiago — greenzon3</title>
+  <desc id="desc">Hardware &amp; Troubleshooting to IT Support to Cybersecurity. Python, Bash, Networking, SQL, Windows and Linux.</desc>
+
+  <!-- Card background -->
+  <rect x="0.5" y="0.5" width="879" height="189" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Subtle surface panel on right side -->
+  <rect x="596" y="16" width="268" height="158" rx="8" fill="#f6f8fa" stroke="#e1e6eb" stroke-width="1"/>
+
+  <!-- Subtle corner registration marks -->
+  <path d="M20 20 h10 M20 20 v10" fill="none" stroke="#d0d7de" stroke-width="1.2" stroke-linecap="square"/>
+  <path d="M20 170 h10 M20 170 v-10" fill="none" stroke="#d0d7de" stroke-width="1.2" stroke-linecap="square"/>
+
+  <!-- Minimalist PCB-trace to network-node motif (hardware -> network -> security) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subtle alignment grid dots -->
+    <g fill="#d5dce3" stroke="none">
+      <circle cx="620" cy="40" r="1"/><circle cx="656" cy="40" r="1"/><circle cx="692" cy="40" r="1"/>
+      <circle cx="728" cy="40" r="1"/><circle cx="764" cy="40" r="1"/><circle cx="800" cy="40" r="1"/><circle cx="836" cy="40" r="1"/>
+      <circle cx="620" cy="76" r="1"/><circle cx="656" cy="76" r="1"/><circle cx="692" cy="76" r="1"/>
+      <circle cx="728" cy="76" r="1"/><circle cx="764" cy="76" r="1"/><circle cx="800" cy="76" r="1"/><circle cx="836" cy="76" r="1"/>
+      <circle cx="620" cy="112" r="1"/><circle cx="656" cy="112" r="1"/><circle cx="692" cy="112" r="1"/>
+      <circle cx="728" cy="112" r="1"/><circle cx="764" cy="112" r="1"/><circle cx="800" cy="112" r="1"/><circle cx="836" cy="112" r="1"/>
+      <circle cx="620" cy="148" r="1"/><circle cx="656" cy="148" r="1"/><circle cx="692" cy="148" r="1"/>
+      <circle cx="728" cy="148" r="1"/><circle cx="764" cy="148" r="1"/><circle cx="800" cy="148" r="1"/><circle cx="836" cy="148" r="1"/>
+    </g>
+
+    <!-- Secondary PCB traces -->
+    <path d="M624 58 h26 l18 18 h32 l18 -18 h28" stroke="#c3ccd6" stroke-width="1.3"/>
+    <path d="M624 130 h24 l18 -18 h34 l16 16 h32" stroke="#c3ccd6" stroke-width="1.3"/>
+    <path d="M668 94 h32 l20 -20 h16" stroke="#c3ccd6" stroke-width="1.2"/>
+    <path d="M776 94 h34 l16 -16" stroke="#c3ccd6" stroke-width="1.2"/>
+    <path d="M776 94 l22 22 h28" stroke="#c3ccd6" stroke-width="1.2"/>
+    <path d="M746 58 l30 36" stroke="#c3ccd6" stroke-width="1.1"/>
+    <path d="M748 128 l28 -34" stroke="#c3ccd6" stroke-width="1.1"/>
+
+    <!-- Primary highlighted trace from hardware pad to active security node -->
+    <path d="M624 94 h44 l16 0 h46 l16 -16 l18 16 h12" stroke="#1a7f37" stroke-width="1.6" stroke-opacity="0.72"/>
+
+    <!-- Hardware die / IC pads on the left of the panel -->
+    <rect x="614" y="50" width="12" height="16" rx="2" fill="#ffffff" stroke="#b6c0cb" stroke-width="1.2"/>
+    <rect x="614" y="86" width="12" height="16" rx="2" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.75" stroke-width="1.3"/>
+    <rect x="614" y="122" width="12" height="16" rx="2" fill="#ffffff" stroke="#b6c0cb" stroke-width="1.2"/>
+
+    <!-- Faint concentric rings around primary node -->
+    <circle cx="776" cy="94" r="28" stroke="#1a7f37" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="776" cy="94" r="15" stroke="#1a7f37" stroke-opacity="0.34" stroke-width="1.1"/>
+
+    <!-- Secondary network nodes -->
+    <circle cx="736" cy="74" r="2.2" fill="#ffffff" stroke="#8c959f" stroke-width="1.2"/>
+    <circle cx="746" cy="58" r="3.2" fill="#ffffff" stroke="#8c959f" stroke-width="1.3"/>
+    <circle cx="748" cy="128" r="3.2" fill="#ffffff" stroke="#8c959f" stroke-width="1.3"/>
+    <circle cx="826" cy="78" r="3" fill="#ffffff" stroke="#8c959f" stroke-width="1.3"/>
+    <circle cx="826" cy="116" r="3" fill="#ffffff" stroke="#8c959f" stroke-width="1.3"/>
+    <circle cx="668" cy="94" r="2.6" fill="#1a7f37" fill-opacity="0.72" stroke="none"/>
+
+    <!-- Active accent node -->
+    <circle cx="776" cy="94" r="5" fill="#1a7f37" stroke="#ffffff" stroke-width="1.5"/>
+
+    <!-- Subtle hardware -> network caption inside panel -->
+    <text x="614" y="162" fill="#6e7781" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.6">hw.layer</text>
+    <text x="846" y="162" text-anchor="end" fill="#6e7781" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.6">sec.ops</text>
+  </g>
+
+  <!-- Left Typography Block -->
+  <circle cx="49" cy="44" r="3.5" fill="#1a7f37"/>
+  <text x="61" y="48" fill="#57606a" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.4">greenzon3  //  systems &amp; security</text>
+
+  <text x="44" y="93" fill="#1f2328" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.4">Lucas Alves Santiago</text>
+
+  <text x="44" y="122" fill="#57606a" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Hardware &amp; Troubleshooting  &#x2192;  IT Support  &#x2192;  Cybersecurity</text>
+
+  <line x1="44" y1="142" x2="548" y2="142" stroke="#d8dee4" stroke-width="1"/>
+
+  <text x="44" y="163" fill="#6e7781" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.2">python  &#x00B7;  bash  &#x00B7;  networking  &#x00B7;  sql  &#x00B7;  windows / linux</text>
+</svg>
